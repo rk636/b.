@@ -1,0 +1,1852 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ETG Chacrit Spt Manager</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h2><i class="fas fa-sliders-h"></i> Interaction Details</h2>
+                <button id="closeSidebar" class="close-sidebar-btn">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <div class="sidebar-content">
+                <div class="form-group">
+                    <label for="agentName">Agent Name</label>
+                    <input type="text" id="agentName" class="form-input" placeholder="Agent name..">
+                </div>
+                <button id="clearForm" class="btn btn-secondary">Clear All</button>
+            </div>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="app-header">
+                <div class="logo">
+                    <h1>Booking.com</h1>
+                </div>
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Search scripts...">
+                    <button class="times-icon"><i class="fas fa-times"></i></button>
+                </div>
+                <div class="header-actions">
+                    <button class="header-link-button"><a href="https://mis-ghostjm.github.io/GLBMIS/" target="_blank" class="fd-calculator-link">
+                        <i class="fas fa-calculator"></i> FD Calculator
+                    </a></button>
+                </div>
+                <button id="sidebarToggle" class="sidebar-toggle" aria-label="Toggle Sidebar">
+                    <span class="toggle-icon"><i class="fa-solid fa-gear"></i></span>
+                </button>
+            </header>
+
+
+            <nav class="main-nav" id="etg">
+                <button id="rebooking-nav" class="nav-btn active">Rebooking</button>
+                <button id="cancellation-nav" class="nav-btn active">Cancellation</button>
+                <button id="flightconfirmation-nav" class="nav-btn active">Flight confirmation</button>
+                <button id="schedulechange-nav" class="nav-btn active">Schedule change</button>
+                <button id="refundstatus-nav" class="nav-btn active">Refund status</button>
+                <button id="namecorrection-nav" class="nav-btn active">Name correction</button>
+                <button id="passportupdate-nav" class="nav-btn active">Passport update</button>
+                <button id="invoice-nav" class="nav-btn active">Invoice</button>
+                <button id="checkin-nav" class="nav-btn active">Check In</button>
+                <button id="seat-nav" class="nav-btn active">Seat selection</button>
+                <button id="baggage-nav" class="nav-btn active">Baggage</button>
+                <button id="flightpayments-nav" class="nav-btn active">Flight payments</button>
+                <button id="alreadysupport-nav" class="nav-btn active">Already on support</button>
+                <button id="namechange-nav" class="nav-btn active">Name Change</button>
+                <button id="vicancellation-nav" class="nav-btn active">VI-Cancellation</button>
+                <button id="virebooking-nav" class="nav-btn active">VI-Rebooking</button>
+            </nav>
+
+            <div class="sections-container">
+                <!-- Rebooking Section -->
+                <section id="rebooking-section" class="interaction-section active">
+                    <div class ="section-grid">
+                        <div class="section-headers">
+                            <h3>Booking Opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                            
+                        </div>
+                        <div class="section-headers">
+                            <h3>ETG opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Requesting pax to wait to review the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I see that you have shared your request please allow me a moment to review it. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Acknowledging the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Based on what you have shared. I understand that you nee help with flight date change Is that correct? 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Commitment to assist.</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                You've come to the right place! I'll do my best to find the most suitable solution for you!
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Probing permission</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                To better assist you. I'll need to ask a few question. Is that ok?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Rebooking probing</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                May I know whichof the following flight you would like to reschedule?
+                                <span class="manual-edit" data-default-text="[Flights]" onclick="enableTextEdit(this)">[Flights]</span>
+                            </div>
+                            <div class="section-scripts">
+                            <div class="script-card">
+                                Could you please confirm if you wish to change the departure or arrival airport of the mentioned flight?
+                            </div>
+                            <div class="script-card">
+                                May I know if you wish to reschedule the flight for specific passenger or for all passngers?
+                            </div>
+                            <div class="script-card">
+                                May I know to which date you wish to reschedule the flight to? 
+                            </div>
+                            <div class="script-card">
+                                May I know the new date of travel? 
+                            </div>
+                        </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Permission to put the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                can I place your chat on hold to to review the flight availability and rebooking policies?  
+                        </div>
+                        <div class="section-headers">
+                            <h3>Putting the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for the confirmation <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience. I'll be back as soon as possible.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Unholding chat</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for your patience <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Rebooking solution</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Thank you for your patience <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>. I really appreciate it. 
+                            </div>
+                            <div class="script-card">
+                                Could you please confirm if following flights suits you travel needs <span class="manual-edit" data-default-text="[New flight]" onclick="enableTextEdit(this)">[New flight]</span>.
+                            </div>
+                            <div class="script-card">
+                                Thankyou for the confirmation <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>. Please allow me 5 minutes to calculate the cost of making the changes. 
+                            </div>
+                            <div class="script-card">
+                                Thankyou for your patience <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>. I would like to inform that to change the current flight to you requested flight airline is charging a fee of 
+                                <span class="manual-edit" data-default-text="[New flight cost]" onclick="enableTextEdit(this)">[New flight cost]</span>
+                                Other add on products, seat and meal preference may not get transferred to new flight. Luggage allowance may remain same. 
+                            </div>
+                            <div class="script-card">
+                                Thankyou for your patience <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>. I would like to inform that to change the current flight to you requested flight airline is charging a fee of 
+                                <span class="manual-edit" data-default-text="[New flight cost]" onclick="enableTextEdit(this)">[New flight cost]</span> and 
+                                our handling fee of <span class="manual-edit" data-default-text="[Handling fee]" onclick="enableTextEdit(this)">[Handling fee]</span> will be applicable.
+                                Other add on products, seat and meal preference may not get transferred to new flight. Luggage allowance may remain same. 
+                            </div>
+                            <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>
+                                Great news - your payment has been received! We're now processing the changes, and our ticketing team will send your updated ticket to your email shortly. You can expect to receive it as soon as possible. 
+                                If there's anything you need in the meantime, feel free to reach out.
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Gaining Agreement</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I hope everything is clear. Do you have any question or doubt about the solution?
+                            </div>
+                            <div class="script-card">
+                                I hope you are quipped with the information provided. 
+                            </div>
+                            <div class="script-card">
+                                May I know if you agree with the cost of making the changes. Shall I send the payment link? 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Summarizing</h3>
+                        </div>
+                        <div class="script-card">
+                                so, <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                to summarize we dicussed flight date change.
+                                Do you have any further questions? 
+                        </div>
+                        <div class="section-headers">
+                            <h3>Further assistance</h3>
+                        </div>
+                        <div class="script-card">
+                                Is there anything else I can assist you with?  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Closing</h3>
+                        </div>
+                        <div class="script-card">
+                                Thankyou <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                for using our services. 
+                                Should you have any questions please feel free to reach out to us. Have a great day ahead!  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Idle warning</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>
+                                I didn't receive any response, and I want to make sure we're still connected. 
+                                Let me know by responding to the chat. 
+                                Otherwise, this chat will close in 3 minutes.  
+                        </div>
+                </section>
+                <!-- Rebooking Section end -->
+
+                <!-- cancellation Section -->
+                <section id="cancellation-section" class="interaction-section active">
+                    <div class ="section-grid">
+                        <div class="section-headers">
+                            <h3>Booking Opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                            
+                        </div>
+                        <div class="section-headers">
+                            <h3>ETG opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Requesting pax to wait to review the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I see that you have shared your request please allow me a moment to review it. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Acknowledging the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Based on what you have shared. I understand that you nee help with flight cancellation Is that correct? 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Commitment to assist.</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                You've come to the right place! I'll do my best to find the most suitable solution for you!
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Probing permission</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                To better assist you. I'll need to ask a few question. Is that ok?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Permission to put the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                can I place your chat on hold to to review the flight availability and rebooking policies?  
+                        </div>
+                        <div class="section-headers">
+                            <h3>Putting the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for the confirmation <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience. I'll be back as soon as possible.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Unholding chat</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for your patience <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Gaining agreement</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I hope everything is clear. Do you have any question or doubt about the solution?
+                            </div>
+                            <div class="script-card">
+                                I hope you are quipped with the information provided. 
+                            </div>
+                            <div class="script-card">
+                                May I know if you agree with the information provided. Shall I cancel the reservation? 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Summarizing</h3>
+                        </div>
+                        <div class="script-card">
+                                so, <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                to summarize we dicussed cancellation.
+                                Do you have any further questions? 
+                        </div>
+                        <div class="section-headers">
+                            <h3>Further assistance</h3>
+                        </div>
+                        <div class="script-card">
+                                Is there anything else I can assist you with?  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Closing</h3>
+                        </div>
+                        <div class="script-card">
+                                Thankyou <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                for using our services. 
+                                Should you have any questions please feel free to reach out to us. Have a great day ahead!  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Idle warning</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>
+                                I didn't receive any response, and I want to make sure we're still connected. 
+                                Let me know by responding to the chat. 
+                                Otherwise, this chat will close in 3 minutes.  
+                        </div>
+                </section>
+                <!-- cancellation Section end -->
+
+                <!-- flight confirmation Section -->
+                <section id="flightconfirmation-section" class="interaction-section active">
+                    <div class ="section-grid">
+                        <div class="section-headers">
+                            <h3>Booking Opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                            
+                        </div>
+                        <div class="section-headers">
+                            <h3>ETG opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Requesting pax to wait to review the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I see that you have shared your request please allow me a moment to review it. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Acknowledging the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Based on what you have shared. I understand that you nee help with flight confirmation. Is that correct? 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Commitment to assist.</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                You've come to the right place! I'll do my best to find the most suitable solution for you!
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Probing permission</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                To better assist you. I'll need to ask a few question. Is that ok?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Permission to put the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                can I place your chat on hold to to review the flight availability and rebooking policies?  
+                        </div>
+                        <div class="section-headers">
+                            <h3>Putting the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for the confirmation <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience. I'll be back as soon as possible.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Unholding chat</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for your patience <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Gaining agreement</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I hope the information provided is clear. May I know if you have any doubt about the information provided? 
+                            </div>
+                            <div class="script-card">
+                                I hope you are quipped with the information provided. 
+                            </div>
+                            <div class="script-card">
+                                May I know if you agree with the information provided. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Summarizing</h3>
+                        </div>
+                        <div class="script-card">
+                                so, <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                to summarize we dicussed flight confirmation.
+                                Do you have any further questions? 
+                        </div>
+                        <div class="section-headers">
+                            <h3>Further assistance</h3>
+                        </div>
+                        <div class="script-card">
+                                Is there anything else I can assist you with?  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Closing</h3>
+                        </div>
+                        <div class="script-card">
+                                Thankyou <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                for using our services. 
+                                Should you have any questions please feel free to reach out to us. Have a great day ahead!  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Idle warning</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>
+                                I didn't receive any response, and I want to make sure we're still connected. 
+                                Let me know by responding to the chat. 
+                                Otherwise, this chat will close in 3 minutes.  
+                        </div>
+                </section>
+                <!-- flight confirmation end -->
+
+                <!-- schedule change Section  -->
+                <section id="schedulechange-section" class="interaction-section active">
+                    <div class ="section-grid">
+                        <div class="section-headers">
+                            <h3>Booking Opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                            
+                        </div>
+                        <div class="section-headers">
+                            <h3>ETG opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Requesting pax to wait to review the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I see that you have shared your request please allow me a moment to review it. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Acknowledging the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Based on what you have shared. I understand that you nee help with schedule change. Is that correct? 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Commitment to assist.</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                You've come to the right place! I'll do my best to find the most suitable solution for you!
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Probing permission</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                To better assist you. I'll need to ask a few question. Is that ok?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Permission to put the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                can I place your chat on hold to to review the flight availability and rebooking policies?  
+                        </div>
+                        <div class="section-headers">
+                            <h3>Putting the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for the confirmation <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience. I'll be back as soon as possible.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Unholding chat</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for your patience <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Gaining agreement</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I hope the information provided is clear. May I know if you have any doubt about the information provided? 
+                            </div>
+                            <div class="script-card">
+                                I hope you are quipped with the information provided. 
+                            </div>
+                            <div class="script-card">
+                                May I know if you agree with the information provided. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Summarizing</h3>
+                        </div>
+                        <div class="script-card">
+                                so, <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                to summarize we dicussed schedule change.
+                                Do you have any further questions? 
+                        </div>
+                        <div class="section-headers">
+                            <h3>Further assistance</h3>
+                        </div>
+                        <div class="script-card">
+                                Is there anything else I can assist you with?  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Closing</h3>
+                        </div>
+                        <div class="script-card">
+                                Thankyou <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                for using our services. 
+                                Should you have any questions please feel free to reach out to us. Have a great day ahead!  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Idle warning</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>
+                                I didn't receive any response, and I want to make sure we're still connected. 
+                                Let me know by responding to the chat. 
+                                Otherwise, this chat will close in 3 minutes.  
+                        </div>
+                </section>
+                <!-- schedule change Section end -->
+                 
+                <!-- refund status Section  -->
+                <section id="refundstatus-section" class="interaction-section active">
+                    <div class ="section-grid">
+                        <div class="section-headers">
+                            <h3>Booking Opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                            
+                        </div>
+                        <div class="section-headers">
+                            <h3>ETG opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Requesting pax to wait to review the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I see that you have shared your request please allow me a moment to review it. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Acknowledging the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Based on what you have shared. I understand that you nee help with refund status. Is that correct? 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Commitment to assist.</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                You've come to the right place! I'll do my best to find the most suitable solution for you!
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Probing permission</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                To better assist you. I'll need to ask a few question. Is that ok?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Permission to put the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                can I place your chat on hold to to review the flight availability and rebooking policies?  
+                        </div>
+                        <div class="section-headers">
+                            <h3>Putting the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for the confirmation <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience. I'll be back as soon as possible.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Unholding chat</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for your patience <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Gaining agreement</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I hope the information provided is clear. May I know if you have any doubt about the information provided? 
+                            </div>
+                            <div class="script-card">
+                                I hope you are quipped with the information provided. 
+                            </div>
+                            <div class="script-card">
+                                May I know if you agree with the information provided. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Summarizing</h3>
+                        </div>
+                        <div class="script-card">
+                                so, <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                to summarize we dicussed refund status.
+                                Do you have any further questions? 
+                        </div>
+                        <div class="section-headers">
+                            <h3>Further assistance</h3>
+                        </div>
+                        <div class="script-card">
+                                Is there anything else I can assist you with?  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Closing</h3>
+                        </div>
+                        <div class="script-card">
+                                Thankyou <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                for using our services. 
+                                Should you have any questions please feel free to reach out to us. Have a great day ahead!  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Idle warning</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>
+                                I didn't receive any response, and I want to make sure we're still connected. 
+                                Let me know by responding to the chat. 
+                                Otherwise, this chat will close in 3 minutes.  
+                        </div>
+                </section>
+                <!-- refund status Section end -->
+                 
+                <!-- name correction Section  -->
+                <section id="namecorrection-section" class="interaction-section active">
+                    <div class ="section-grid">
+                        <div class="section-headers">
+                            <h3>Booking Opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                            
+                        </div>
+                        <div class="section-headers">
+                            <h3>ETG opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Requesting pax to wait to review the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I see that you have shared your request please allow me a moment to review it. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Acknowledging the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Based on what you have shared. I understand that you nee help with name correction. Is that correct? 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Commitment to assist.</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                You've come to the right place! I'll do my best to find the most suitable solution for you!
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Probing permission</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                To better assist you. I'll need to ask a few question. Is that ok?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Permission to put the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                can I place your chat on hold to to review the flight availability and rebooking policies?  
+                        </div>
+                        <div class="section-headers">
+                            <h3>Putting the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for the confirmation <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience. I'll be back as soon as possible.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Unholding chat</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for your patience <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Gaining agreement</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I hope the information provided is clear. May I know if you have any doubt about the information provided? 
+                            </div>
+                            <div class="script-card">
+                                I hope you are quipped with the information provided. 
+                            </div>
+                            <div class="script-card">
+                                May I know if you agree with the information provided. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Summarizing</h3>
+                        </div>
+                        <div class="script-card">
+                                so, <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                to summarize we dicussed name correction.
+                                Do you have any further questions? 
+                        </div>
+                        <div class="section-headers">
+                            <h3>Further assistance</h3>
+                        </div>
+                        <div class="script-card">
+                                Is there anything else I can assist you with?  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Closing</h3>
+                        </div>
+                        <div class="script-card">
+                                Thankyou <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                for using our services. 
+                                Should you have any questions please feel free to reach out to us. Have a great day ahead!  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Idle warning</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>
+                                I didn't receive any response, and I want to make sure we're still connected. 
+                                Let me know by responding to the chat. 
+                                Otherwise, this chat will close in 3 minutes.  
+                        </div>
+                </section>
+                <!-- name correction Section end -->
+                 
+                <!-- passport update Section  -->
+                <section id="passportupdate-section" class="interaction-section active">
+                    <div class ="section-grid">
+                        <div class="section-headers">
+                            <h3>Booking Opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                            
+                        </div>
+                        <div class="section-headers">
+                            <h3>ETG opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Requesting pax to wait to review the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I see that you have shared your request please allow me a moment to review it. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Acknowledging the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Based on what you have shared. I understand that you nee help with passport update. Is that correct? 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Commitment to assist.</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                You've come to the right place! I'll do my best to find the most suitable solution for you!
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Probing permission</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                To better assist you. I'll need to ask a few question. Is that ok?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Permission to put the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                can I place your chat on hold to to review the flight availability and rebooking policies?  
+                        </div>
+                        <div class="section-headers">
+                            <h3>Putting the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for the confirmation <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience. I'll be back as soon as possible.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Unholding chat</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for your patience <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Gaining agreement</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I hope the information provided is clear. May I know if you have any doubt about the information provided? 
+                            </div>
+                            <div class="script-card">
+                                I hope you are quipped with the information provided. 
+                            </div>
+                            <div class="script-card">
+                                May I know if you agree with the information provided. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Summarizing</h3>
+                        </div>
+                        <div class="script-card">
+                                so, <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                to summarize we dicussed passport update.
+                                Do you have any further questions? 
+                        </div>
+                        <div class="section-headers">
+                            <h3>Further assistance</h3>
+                        </div>
+                        <div class="script-card">
+                                Is there anything else I can assist you with?  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Closing</h3>
+                        </div>
+                        <div class="script-card">
+                                Thankyou <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                for using our services. 
+                                Should you have any questions please feel free to reach out to us. Have a great day ahead!  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Idle warning</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>
+                                I didn't receive any response, and I want to make sure we're still connected. 
+                                Let me know by responding to the chat. 
+                                Otherwise, this chat will close in 3 minutes.  
+                        </div>
+                </section>
+                <!-- passport update Section end -->
+                 
+                <!-- invoice Section  -->
+                <section id="invoice-section" class="interaction-section active">
+                    <div class ="section-grid">
+                        <div class="section-headers">
+                            <h3>Booking Opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                            
+                        </div>
+                        <div class="section-headers">
+                            <h3>ETG opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Requesting pax to wait to review the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I see that you have shared your request please allow me a moment to review it. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Acknowledging the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Based on what you have shared. I understand that you nee help with invoice. Is that correct? 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Commitment to assist.</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                You've come to the right place! I'll do my best to find the most suitable solution for you!
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Probing permission</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                To better assist you. I'll need to ask a few question. Is that ok?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Permission to put the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                can I place your chat on hold to to review the flight availability and rebooking policies?  
+                        </div>
+                        <div class="section-headers">
+                            <h3>Putting the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for the confirmation <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience. I'll be back as soon as possible.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Unholding chat</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for your patience <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Gaining agreement</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I hope the information provided is clear. May I know if you have any doubt about the information provided? 
+                            </div>
+                            <div class="script-card">
+                                I hope you are quipped with the information provided. 
+                            </div>
+                            <div class="script-card">
+                                May I know if you agree with the information provided. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Summarizing</h3>
+                        </div>
+                        <div class="script-card">
+                                so, <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                to summarize we dicussed invoice.
+                                Do you have any further questions? 
+                        </div>
+                        <div class="section-headers">
+                            <h3>Further assistance</h3>
+                        </div>
+                        <div class="script-card">
+                                Is there anything else I can assist you with?  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Closing</h3>
+                        </div>
+                        <div class="script-card">
+                                Thankyou <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                for using our services. 
+                                Should you have any questions please feel free to reach out to us. Have a great day ahead!  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Idle warning</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>
+                                I didn't receive any response, and I want to make sure we're still connected. 
+                                Let me know by responding to the chat. 
+                                Otherwise, this chat will close in 3 minutes.  
+                        </div>
+                </section>
+                <!-- invoice Section end -->
+                
+                <!-- check in Section -->
+                 <section id="checkin-section" class="interaction-section active">
+                    <div class ="section-grid">
+                        <div class="section-headers">
+                            <h3>Booking Opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                            
+                        </div>
+                        <div class="section-headers">
+                            <h3>ETG opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Requesting pax to wait to review the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I see that you have shared your request please allow me a moment to review it. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Acknowledging the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Based on what you have shared. I understand that you nee help with check in. Is that correct? 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Commitment to assist.</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                You've come to the right place! I'll do my best to find the most suitable solution for you!
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Probing permission</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                To better assist you. I'll need to ask a few question. Is that ok?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Permission to put the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                can I place your chat on hold to to review the flight availability and rebooking policies?  
+                        </div>
+                        <div class="section-headers">
+                            <h3>Putting the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for the confirmation <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience. I'll be back as soon as possible.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Unholding chat</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for your patience <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Gaining agreement</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I hope the information provided is clear. May I know if you have any doubt about the information provided? 
+                            </div>
+                            <div class="script-card">
+                                I hope you are quipped with the information provided. 
+                            </div>
+                            <div class="script-card">
+                                May I know if you agree with the information provided. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Summarizing</h3>
+                        </div>
+                        <div class="script-card">
+                                so, <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                to summarize we dicussed check in.
+                                Do you have any further questions? 
+                        </div>
+                        <div class="section-headers">
+                            <h3>Further assistance</h3>
+                        </div>
+                        <div class="script-card">
+                                Is there anything else I can assist you with?  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Closing</h3>
+                        </div>
+                        <div class="script-card">
+                                Thankyou <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                for using our services. 
+                                Should you have any questions please feel free to reach out to us. Have a great day ahead!  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Idle warning</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>
+                                I didn't receive any response, and I want to make sure we're still connected. 
+                                Let me know by responding to the chat. 
+                                Otherwise, this chat will close in 3 minutes.  
+                        </div>
+                </section>
+                <!-- check in Section end -->
+                 
+                <!-- seat selection Section  -->
+                <section id="seat-section" class="interaction-section active">
+                    <div class ="section-grid">
+                        <div class="section-headers">
+                            <h3>Booking Opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                            
+                        </div>
+                        <div class="section-headers">
+                            <h3>ETG opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Requesting pax to wait to review the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I see that you have shared your request please allow me a moment to review it. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Acknowledging the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Based on what you have shared. I understand that you nee help with seat selection. Is that correct? 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Commitment to assist.</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                You've come to the right place! I'll do my best to find the most suitable solution for you!
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Probing permission</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                To better assist you. I'll need to ask a few question. Is that ok?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Permission to put the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                can I place your chat on hold to to review the flight availability and rebooking policies?  
+                        </div>
+                        <div class="section-headers">
+                            <h3>Putting the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for the confirmation <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience. I'll be back as soon as possible.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Unholding chat</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for your patience <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Gaining agreement</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I hope the information provided is clear. May I know if you have any doubt about the information provided? 
+                            </div>
+                            <div class="script-card">
+                                I hope you are quipped with the information provided. 
+                            </div>
+                            <div class="script-card">
+                                May I know if you agree with the information provided. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Summarizing</h3>
+                        </div>
+                        <div class="script-card">
+                                so, <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                to summarize we dicussed seat selection.
+                                Do you have any further questions? 
+                        </div>
+                        <div class="section-headers">
+                            <h3>Further assistance</h3>
+                        </div>
+                        <div class="script-card">
+                                Is there anything else I can assist you with?  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Closing</h3>
+                        </div>
+                        <div class="script-card">
+                                Thankyou <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                for using our services. 
+                                Should you have any questions please feel free to reach out to us. Have a great day ahead!  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Idle warning</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>
+                                I didn't receive any response, and I want to make sure we're still connected. 
+                                Let me know by responding to the chat. 
+                                Otherwise, this chat will close in 3 minutes.  
+                        </div>
+                </section>
+                <!-- seat selection Section end -->
+                 
+                <!-- baggage Section  -->
+                <section id="baggage-section" class="interaction-section active">
+                    <div class ="section-grid">
+                        <div class="section-headers">
+                            <h3>Booking Opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                            
+                        </div>
+                        <div class="section-headers">
+                            <h3>ETG opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Requesting pax to wait to review the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I see that you have shared your request please allow me a moment to review it. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Acknowledging the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Based on what you have shared. I understand that you nee help with baggage. Is that correct? 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Commitment to assist.</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                You've come to the right place! I'll do my best to find the most suitable solution for you!
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Probing permission</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                To better assist you. I'll need to ask a few question. Is that ok?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Permission to put the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                can I place your chat on hold to to review the flight availability and rebooking policies?  
+                        </div>
+                        <div class="section-headers">
+                            <h3>Putting the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for the confirmation <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience. I'll be back as soon as possible.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Unholding chat</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for your patience <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Gaining agreement</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I hope the information provided is clear. May I know if you have any doubt about the information provided? 
+                            </div>
+                            <div class="script-card">
+                                I hope you are quipped with the information provided. 
+                            </div>
+                            <div class="script-card">
+                                May I know if you agree with the information provided. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Summarizing</h3>
+                        </div>
+                        <div class="script-card">
+                                so, <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                to summarize we dicussed baggage.
+                                Do you have any further questions? 
+                        </div>
+                        <div class="section-headers">
+                            <h3>Further assistance</h3>
+                        </div>
+                        <div class="script-card">
+                                Is there anything else I can assist you with?  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Closing</h3>
+                        </div>
+                        <div class="script-card">
+                                Thankyou <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                for using our services. 
+                                Should you have any questions please feel free to reach out to us. Have a great day ahead!  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Idle warning</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>
+                                I didn't receive any response, and I want to make sure we're still connected. 
+                                Let me know by responding to the chat. 
+                                Otherwise, this chat will close in 3 minutes.  
+                        </div>
+                </section>
+                <!-- baggage Section end -->
+                 
+                <!-- flihgt payments Section  -->
+                <section id="flightpayments-section" class="interaction-section active">
+                    <div class ="section-grid">
+                        <div class="section-headers">
+                            <h3>Booking Opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                            
+                        </div>
+                        <div class="section-headers">
+                            <h3>ETG opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Requesting pax to wait to review the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I see that you have shared your request please allow me a moment to review it. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Acknowledging the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Based on what you have shared. I understand that you nee help with flight payments. Is that correct? 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Commitment to assist.</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                You've come to the right place! I'll do my best to find the most suitable solution for you!
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Probing permission</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                To better assist you. I'll need to ask a few question. Is that ok?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Permission to put the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                can I place your chat on hold to to review the flight availability and rebooking policies?  
+                        </div>
+                        <div class="section-headers">
+                            <h3>Putting the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for the confirmation <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience. I'll be back as soon as possible.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Unholding chat</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for your patience <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Gaining agreement</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I hope the information provided is clear. May I know if you have any doubt about the information provided? 
+                            </div>
+                            <div class="script-card">
+                                I hope you are quipped with the information provided. 
+                            </div>
+                            <div class="script-card">
+                                May I know if you agree with the information provided. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Summarizing</h3>
+                        </div>
+                        <div class="script-card">
+                                so, <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                to summarize we dicussed flight payments.
+                                Do you have any further questions? 
+                        </div>
+                        <div class="section-headers">
+                            <h3>Further assistance</h3>
+                        </div>
+                        <div class="script-card">
+                                Is there anything else I can assist you with?  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Closing</h3>
+                        </div>
+                        <div class="script-card">
+                                Thankyou <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                for using our services. 
+                                Should you have any questions please feel free to reach out to us. Have a great day ahead!  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Idle warning</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>
+                                I didn't receive any response, and I want to make sure we're still connected. 
+                                Let me know by responding to the chat. 
+                                Otherwise, this chat will close in 3 minutes.  
+                        </div>
+                </section>
+                <!-- flihgt payments Section end -->
+                 
+                <!-- already on support Section  -->
+                <section id="alreadysupport-section" class="interaction-section active"></section> 
+                <!-- already on support Section end -->
+                 
+                <!-- name cange Section  -->
+                <section id="namechange-section" class="interaction-section active">
+                    <div class ="section-grid">
+                        <div class="section-headers">
+                            <h3>Booking Opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Gotogate Customer Care in partnership with Booking.com <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                            
+                        </div>
+                        <div class="section-headers">
+                            <h3>ETG opening</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. 
+                            </div>
+                            <div class="script-card">
+                                Welcome to Customer Care <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>! 
+                                My name is <span class="agent_name" data-default-text="[Agent name]">[Agent name]</span>. How may I help you today?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Requesting pax to wait to review the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I see that you have shared your request please allow me a moment to review it. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Acknowledging the request</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                Based on what you have shared. I understand that you nee help with namechange. Is that correct? 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Commitment to assist.</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                You've come to the right place! I'll do my best to find the most suitable solution for you!
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Probing permission</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                To better assist you. I'll need to ask a few question. Is that ok?
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Permission to put the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                can I place your chat on hold to to review the flight availability and rebooking policies?  
+                        </div>
+                        <div class="section-headers">
+                            <h3>Putting the chat on hold</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for the confirmation <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience. I'll be back as soon as possible.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Unholding chat</h3>
+                        </div>
+                        <div class="script-card">
+                                Thank you so much for your patience <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                I really appreciate your patience.   
+                        </div>
+                        <div class="section-headers">
+                            <h3>Gaining agreement</h3>
+                        </div>
+                        <div class="section-scripts">
+                            <div class="script-card">
+                                I hope the information provided is clear. May I know if you have any doubt about the information provided? 
+                            </div>
+                            <div class="script-card">
+                                I hope you are quipped with the information provided. 
+                            </div>
+                            <div class="script-card">
+                                May I know if you agree with the information provided. 
+                            </div>
+                        </div>
+                        <div class="section-headers">
+                            <h3>Summarizing</h3>
+                        </div>
+                        <div class="script-card">
+                                so, <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                to summarize we dicussed name change.
+                                Do you have any further questions? 
+                        </div>
+                        <div class="section-headers">
+                            <h3>Further assistance</h3>
+                        </div>
+                        <div class="script-card">
+                                Is there anything else I can assist you with?  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Closing</h3>
+                        </div>
+                        <div class="script-card">
+                                Thankyou <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>,
+                                for using our services. 
+                                Should you have any questions please feel free to reach out to us. Have a great day ahead!  
+                            </div>
+                        <div class="section-headers">
+                            <h3>Idle warning</h3>
+                        </div>
+                        <div class="script-card">
+                                <span class="manual-edit" data-default-text="[Cx Name]" onclick="enableTextEdit(this)">[Cx Name]</span>
+                                I didn't receive any response, and I want to make sure we're still connected. 
+                                Let me know by responding to the chat. 
+                                Otherwise, this chat will close in 3 minutes.  
+                        </div>
+                </section>
+                <!-- name change Section end -->
+                 
+                <!-- VI cancellation Section  -->
+                <section id="vicancellation-section" class="interaction-section active"></section> 
+                <!-- VI cancellation Section end -->
+                 
+                <!-- VI Rebooking Section  -->
+                <section id="virebooking-section" class="interaction-section active"></section> 
+                <!-- VI Rebooking Section end --> 
+
+            </div>
+
+
+            
+
+            
+        </main>
+        <!-- Tooltip -->
+        <div id="tooltip" class="tooltip">Copied!</div>
+    </div>
+    <script src="script.js"></script>
+    <script src="errandsfunction.js"></script>
+</body>
+</html>
